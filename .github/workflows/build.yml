@@ -39,22 +39,13 @@ jobs:
 
       - name: Install Image Tools
         run: sudo apt-get install -y imagemagick
+      
+      - name: Install Capacitor Assets
+        run: npm install @capacitor/assets
 
       - name: Generate proper Android icons
-        run: |
-          ICON=assets/icon.png
-
-          mkdir -p android/app/src/main/res/mipmap-mdpi
-          mkdir -p android/app/src/main/res/mipmap-hdpi
-          mkdir -p android/app/src/main/res/mipmap-xhdpi
-          mkdir -p android/app/src/main/res/mipmap-xxhdpi
-          mkdir -p android/app/src/main/res/mipmap-xxxhdpi
-
-          convert $ICON -resize 48x48 android/app/src/main/res/mipmap-mdpi/ic_launcher.png
-          convert $ICON -resize 72x72 android/app/src/main/res/mipmap-hdpi/ic_launcher.png
-          convert $ICON -resize 96x96 android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
-          convert $ICON -resize 144x144 android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
-          convert $ICON -resize 192x192 android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+        run: npx @capacitor/assets generate
+          
       - name: Clean build
         run: cd android && ./gradlew clean      
 
