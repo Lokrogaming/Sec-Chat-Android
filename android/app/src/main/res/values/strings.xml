@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">LGG For Android</string>
-    <string name="title_activity_main">LGG</string>
-    <string name="package_name">lgg.lovable.app</string>
-    <string name="custom_url_scheme">lgg.lovable.app</string>
+    <string name="app_name">Sec-Chat</string>
+    <string name="title_activity_main">Sec-Chat</string>
+    <string name="package_name">secchat.lovable.app</string>
+    <string name="custom_url_scheme">sec-chat.lovable.app</string>
 </resources>
