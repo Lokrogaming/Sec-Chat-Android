@@ -1,0 +1,72 @@
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Node (wichtig für Capacitor 8)
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm install
+
+      # Capacitor sync
+      - name: Sync Capacitor
+        run: npx cap sync android
+
+      # Java für Gradle
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      # Gradle Permission fix
+      - name: Make Gradle executable
+        run: chmod +x android/gradlew
+
+      - name: Install Image Tools
+        run: sudo apt-get install -y imagemagick
+
+      - name: Generate proper Android icons
+        run: |
+          ICON=assets/icon.png
+
+          mkdir -p android/app/src/main/res/mipmap-mdpi
+          mkdir -p android/app/src/main/res/mipmap-hdpi
+          mkdir -p android/app/src/main/res/mipmap-xhdpi
+          mkdir -p android/app/src/main/res/mipmap-xxhdpi
+          mkdir -p android/app/src/main/res/mipmap-xxxhdpi
+
+          convert $ICON -resize 48x48 android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+          convert $ICON -resize 72x72 android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+          convert $ICON -resize 96x96 android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+          convert $ICON -resize 144x144 android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+          convert $ICON -resize 192x192 android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+      - name: Clean build
+        run: cd android && ./gradlew clean      
+
+      # Build APK
+      - name: Build Debug APK
+        run: |
+          cd android
+          ./gradlew assembleDebug
+
+      # Upload APK
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: android/app/build/outputs/apk/debug/app-debug.apk

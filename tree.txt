@@ -1,0 +1,2300 @@
+.
+├── .github
+│   └── workflows
+│       └── build.yml
+├── android
+│   ├── .gitignore
+│   ├── app
+│   │   ├── .gitignore
+│   │   ├── build
+│   │   │   └── .npmkeep
+│   │   ├── build.gradle
+│   │   ├── capacitor.build.gradle
+│   │   ├── proguard-rules.pro
+│   │   └── src
+│   │       ├── androidTest
+│   │       │   └── java
+│   │       │       └── com
+│   │       │           └── getcapacitor
+│   │       │               └── myapp
+│   │       │                   └── ExampleInstrumentedTest.java
+│   │       ├── main
+│   │       │   ├── AndroidManifest.xml
+│   │       │   ├── assets
+│   │       │   │   ├── capacitor.config.json
+│   │       │   │   ├── capacitor.plugins.json
+│   │       │   │   └── public
+│   │       │   │       ├── cordova.js
+│   │       │   │       ├── cordova_plugins.js
+│   │       │   │       └── index.html
+│   │       │   ├── java
+│   │       │   │   └── lgg
+│   │       │   │       └── lovable
+│   │       │   │           └── app
+│   │       │   │               └── MainActivity.java
+│   │       │   └── res
+│   │       │       ├── drawable
+│   │       │       │   ├── ic_launcher_background.xml
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-land-hdpi
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-land-mdpi
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-land-xhdpi
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-land-xxhdpi
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-land-xxxhdpi
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-port-hdpi
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-port-mdpi
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-port-xhdpi
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-port-xxhdpi
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-port-xxxhdpi
+│   │       │       │   └── splash.png
+│   │       │       ├── drawable-v24
+│   │       │       │   └── ic_launcher_foreground.xml
+│   │       │       ├── icon.png
+│   │       │       ├── layout
+│   │       │       │   └── activity_main.xml
+│   │       │       ├── mipmap-anydpi-v26
+│   │       │       │   ├── ic_launcher.xml
+│   │       │       │   └── ic_launcher_round.xml
+│   │       │       ├── mipmap-hdpi
+│   │       │       │   ├── ic_launcher.png
+│   │       │       │   ├── ic_launcher_foreground.png
+│   │       │       │   └── ic_launcher_round.png
+│   │       │       ├── mipmap-mdpi
+│   │       │       │   ├── ic_launcher.png
+│   │       │       │   ├── ic_launcher_foreground.png
+│   │       │       │   └── ic_launcher_round.png
+│   │       │       ├── mipmap-xhdpi
+│   │       │       │   ├── ic_launcher.png
+│   │       │       │   ├── ic_launcher_foreground.png
+│   │       │       │   └── ic_launcher_round.png
+│   │       │       ├── mipmap-xxhdpi
+│   │       │       │   ├── ic_launcher.png
+│   │       │       │   ├── ic_launcher_foreground.png
+│   │       │       │   └── ic_launcher_round.png
+│   │       │       ├── mipmap-xxxhdpi
+│   │       │       │   ├── ic_launcher.png
+│   │       │       │   ├── ic_launcher_foreground.png
+│   │       │       │   └── ic_launcher_round.png
+│   │       │       ├── values
+│   │       │       │   ├── ic_launcher_background.xml
+│   │       │       │   ├── strings.xml
+│   │       │       │   └── styles.xml
+│   │       │       └── xml
+│   │       │           ├── config.xml
+│   │       │           └── file_paths.xml
+│   │       └── test
+│   │           └── java
+│   │               └── com
+│   │                   └── getcapacitor
+│   │                       └── myapp
+│   │                           └── ExampleUnitTest.java
+│   ├── build.gradle
+│   ├── capacitor-cordova-android-plugins
+│   │   ├── build.gradle
+│   │   ├── cordova.variables.gradle
+│   │   └── src
+│   │       └── main
+│   │           ├── AndroidManifest.xml
+│   │           ├── java
+│   │           │   └── .gitkeep
+│   │           └── res
+│   │               └── .gitkeep
+│   ├── capacitor.settings.gradle
+│   ├── gradle
+│   │   └── wrapper
+│   │       ├── gradle-wrapper.jar
+│   │       └── gradle-wrapper.properties
+│   ├── gradle.properties
+│   ├── gradlew
+│   ├── gradlew.bat
+│   ├── settings.gradle
+│   └── variables.gradle
+├── assets
+│   ├── icon.jpeg
+│   └── icon.png
+├── capacitor.config.json
+├── node_modules
+│   ├── .bin
+│   │   ├── JSONStream -> ../JSONStream/bin.js
+│   │   ├── acorn -> ../acorn/bin/acorn
+│   │   ├── cap -> ../@capacitor/cli/bin/capacitor
+│   │   ├── capacitor -> ../@capacitor/cli/bin/capacitor
+│   │   ├── capacitor-assets -> ../@capacitor/assets/bin/capacitor-assets
+│   │   ├── conventional-changelog-writer -> ../conventional-changelog-writer/cli.js
+│   │   ├── conventional-commits-parser -> ../conventional-commits-parser/cli.js
+│   │   ├── get-pkg-repo -> ../get-pkg-repo/src/cli.js
+│   │   ├── git-raw-commits -> ../git-raw-commits/cli.js
+│   │   ├── git-semver-tags -> ../git-semver-tags/cli.js
+│   │   ├── gradle-to-js -> ../gradle-to-js/cli.js
+│   │   ├── handlebars -> ../handlebars/bin/handlebars
+│   │   ├── he -> ../he/bin/he
+│   │   ├── is-docker -> ../is-docker/cli.js
+│   │   ├── mkdirp -> ../mkdirp/bin/cmd.js
+│   │   ├── native-run -> ../native-run/bin/native-run
+│   │   ├── node-which -> ../which/bin/node-which
+│   │   ├── prebuild-install -> ../prebuild-install/bin.js
+│   │   ├── prettier -> ../prettier/bin-prettier.js
+│   │   ├── rc -> ../rc/cli.js
+│   │   ├── replace -> ../replace/bin/replace.js
+│   │   ├── resolve -> ../resolve/bin/resolve
+│   │   ├── rimraf -> ../rimraf/dist/esm/bin.mjs
+│   │   ├── search -> ../replace/bin/search.js
+│   │   ├── semver -> ../semver/bin/semver.js
+│   │   ├── tree-kill -> ../tree-kill/cli.js
+│   │   ├── ts-node -> ../ts-node/dist/bin.js
+│   │   ├── ts-node-cwd -> ../ts-node/dist/bin-cwd.js
+│   │   ├── ts-node-esm -> ../ts-node/dist/bin-esm.js
+│   │   ├── ts-node-script -> ../ts-node/dist/bin-script.js
+│   │   ├── ts-node-transpile-only -> ../ts-node/dist/bin-transpile.js
+│   │   ├── ts-script -> ../ts-node/dist/bin-script-deprecated.js
+│   │   ├── tsc -> ../typescript/bin/tsc
+│   │   ├── tsserver -> ../typescript/bin/tsserver
+│   │   ├── uglifyjs -> ../uglify-js/bin/uglifyjs
+│   │   ├── uuid -> ../uuid/dist/bin/uuid
+│   │   └── xml-js -> ../xml-js/bin/cli.js
+│   ├── .package-lock.json
+│   ├── @capacitor
+│   │   ├── android
+│   │   │   ├── LICENSE
+│   │   │   ├── capacitor
+│   │   │   │   ├── build.gradle
+│   │   │   │   ├── lint-baseline.xml
+│   │   │   │   ├── lint.xml
+│   │   │   │   ├── proguard-rules.pro
+│   │   │   │   └── src
+│   │   │   │       └── main
+│   │   │   │           ├── AndroidManifest.xml
+│   │   │   │           ├── assets
+│   │   │   │           │   └── native-bridge.js
+│   │   │   │           ├── java
+│   │   │   │           │   └── com
+│   │   │   │           │       └── getcapacitor
+│   │   │   │           │           ├── AndroidProtocolHandler.java
+│   │   │   │           │           ├── App.java
+│   │   │   │           │           ├── AppUUID.java
+│   │   │   │           │           ├── Bridge.java
+│   │   │   │           │           ├── BridgeActivity.java
+│   │   │   │           │           ├── BridgeWebChromeClient.java
+│   │   │   │           │           ├── BridgeWebViewClient.java
+│   │   │   │           │           ├── CapConfig.java
+│   │   │   │           │           ├── CapacitorWebView.java
+│   │   │   │           │           ├── FileUtils.java
+│   │   │   │           │           ├── InvalidPluginException.java
+│   │   │   │           │           ├── InvalidPluginMethodException.java
+│   │   │   │           │           ├── JSArray.java
+│   │   │   │           │           ├── JSExport.java
+│   │   │   │           │           ├── JSExportException.java
+│   │   │   │           │           ├── JSInjector.java
+│   │   │   │           │           ├── JSObject.java
+│   │   │   │           │           ├── JSValue.java
+│   │   │   │           │           ├── Logger.java
+│   │   │   │           │           ├── MessageHandler.java
+│   │   │   │           │           ├── NativePlugin.java
+│   │   │   │           │           ├── PermissionState.java
+│   │   │   │           │           ├── Plugin.java
+│   │   │   │           │           ├── PluginCall.java
+│   │   │   │           │           ├── PluginConfig.java
+│   │   │   │           │           ├── PluginHandle.java
+│   │   │   │           │           ├── PluginInvocationException.java
+│   │   │   │           │           ├── PluginLoadException.java
+│   │   │   │           │           ├── PluginManager.java
+│   │   │   │           │           ├── PluginMethod.java
+│   │   │   │           │           ├── PluginMethodHandle.java
+│   │   │   │           │           ├── PluginResult.java
+│   │   │   │           │           ├── ProcessedRoute.java
+│   │   │   │           │           ├── RouteProcessor.java
+│   │   │   │           │           ├── ServerPath.java
+│   │   │   │           │           ├── UriMatcher.java
+│   │   │   │           │           ├── WebViewListener.java
+│   │   │   │           │           ├── WebViewLocalServer.java
+│   │   │   │           │           ├── annotation
+│   │   │   │           │           │   ├── ActivityCallback.java
+│   │   │   │           │           │   ├── CapacitorPlugin.java
+│   │   │   │           │           │   ├── Permission.java
+│   │   │   │           │           │   └── PermissionCallback.java
+│   │   │   │           │           ├── cordova
+│   │   │   │           │           │   ├── CapacitorCordovaCookieManager.java
+│   │   │   │           │           │   ├── MockCordovaInterfaceImpl.java
+│   │   │   │           │           │   └── MockCordovaWebViewImpl.java
+│   │   │   │           │           ├── plugin
+│   │   │   │           │           │   ├── CapacitorCookieManager.java
+│   │   │   │           │           │   ├── CapacitorCookies.java
+│   │   │   │           │           │   ├── CapacitorHttp.java
+│   │   │   │           │           │   ├── SystemBars.java
+│   │   │   │           │           │   ├── WebView.java
+│   │   │   │           │           │   └── util
+│   │   │   │           │           │       ├── AssetUtil.java
+│   │   │   │           │           │       ├── CapacitorHttpUrlConnection.java
+│   │   │   │           │           │       ├── HttpRequestHandler.java
+│   │   │   │           │           │       ├── ICapacitorHttpUrlConnection.java
+│   │   │   │           │           │       └── MimeType.java
+│   │   │   │           │           └── util
+│   │   │   │           │               ├── HostMask.java
+│   │   │   │           │               ├── InternalUtils.java
+│   │   │   │           │               ├── JSONUtils.java
+│   │   │   │           │               ├── PermissionHelper.java
+│   │   │   │           │               └── WebColor.java
+│   │   │   │           └── res
+│   │   │   │               ├── layout
+│   │   │   │               │   ├── capacitor_bridge_layout_main.xml
+│   │   │   │               │   └── no_webview.xml
+│   │   │   │               └── values
+│   │   │   │                   ├── colors.xml
+│   │   │   │                   ├── strings.xml
+│   │   │   │                   └── styles.xml
+│   │   │   └── package.json
+│   │   ├── cli
+│   │   │   ├── LICENSE
+│   │   │   ├── README.md
+│   │   │   ├── assets
+│   │   │   │   ├── android-template.tar.gz
+│   │   │   │   ├── capacitor-cordova-android-plugins.tar.gz
+│   │   │   │   ├── capacitor-cordova-ios-plugins.tar.gz
+│   │   │   │   ├── ios-pods-template.tar.gz
+│   │   │   │   └── ios-spm-template.tar.gz
+│   │   │   ├── bin
+│   │   │   │   └── capacitor
+│   │   │   ├── dist
+│   │   │   │   ├── android
+│   │   │   │   │   ├── add.js
+│   │   │   │   │   ├── build.js
+│   │   │   │   │   ├── common.js
+│   │   │   │   │   ├── doctor.js
+│   │   │   │   │   ├── open.js
+│   │   │   │   │   ├── run.js
+│   │   │   │   │   └── update.js
+│   │   │   │   ├── colors.js
+│   │   │   │   ├── common.js
+│   │   │   │   ├── config.js
+│   │   │   │   ├── cordova.js
+│   │   │   │   ├── declarations.d.ts
+│   │   │   │   ├── declarations.js
+│   │   │   │   ├── definitions.js
+│   │   │   │   ├── errors.js
+│   │   │   │   ├── framework-configs.js
+│   │   │   │   ├── index.js
+│   │   │   │   ├── ios
+│   │   │   │   │   ├── add.js
+│   │   │   │   │   ├── build.js
+│   │   │   │   │   ├── common.js
+│   │   │   │   │   ├── doctor.js
+│   │   │   │   │   ├── open.js
+│   │   │   │   │   ├── run.js
+│   │   │   │   │   └── update.js
+│   │   │   │   ├── ipc.js
+│   │   │   │   ├── log.js
+│   │   │   │   ├── plugin.js
+│   │   │   │   ├── sysconfig.js
+│   │   │   │   ├── tasks
+│   │   │   │   │   ├── add.js
+│   │   │   │   │   ├── build.js
+│   │   │   │   │   ├── config.js
+│   │   │   │   │   ├── copy.js
+│   │   │   │   │   ├── create.js
+│   │   │   │   │   ├── doctor.js
+│   │   │   │   │   ├── init.js
+│   │   │   │   │   ├── list.js
+│   │   │   │   │   ├── migrate-spm.js
+│   │   │   │   │   ├── migrate.js
+│   │   │   │   │   ├── new-plugin.js
+│   │   │   │   │   ├── open.js
+│   │   │   │   │   ├── run.js
+│   │   │   │   │   ├── serve.js
+│   │   │   │   │   ├── sourcemaps.js
+│   │   │   │   │   ├── sync.js
+│   │   │   │   │   ├── telemetry.js
+│   │   │   │   │   └── update.js
+│   │   │   │   ├── telemetry.js
+│   │   │   │   └── util
+│   │   │   │       ├── cli.js
+│   │   │   │       ├── emoji.js
+│   │   │   │       ├── fn.js
+│   │   │   │       ├── fs.js
+│   │   │   │       ├── iosplugin.js
+│   │   │   │       ├── js.js
+│   │   │   │       ├── livereload.js
+│   │   │   │       ├── monorepotools.js
+│   │   │   │       ├── native-run.js
+│   │   │   │       ├── node.js
+│   │   │   │       ├── promise.js
+│   │   │   │       ├── spm.js
+│   │   │   │       ├── subprocess.js
+│   │   │   │       ├── template.js
+│   │   │   │       ├── term.js
+│   │   │   │       ├── uuid.js
+│   │   │   │       └── xml.js
+│   │   │   └── package.json
+│   │   └── core
+│   │       ├── LICENSE
+│   │       ├── README.md
+│   │       ├── cookies.md
+│   │       ├── cordova.js
+│   │       ├── dist
+│   │       │   ├── capacitor.js
+│   │       │   ├── capacitor.js.map
+│   │       │   ├── index.cjs.js
+│   │       │   ├── index.cjs.js.map
+│   │       │   ├── index.js
+│   │       │   └── index.js.map
+│   │       ├── http.md
+│   │       ├── package.json
+│   │       ├── system-bars.md
+│   │       └── types
+│   │           ├── core-plugins.d.ts
+│   │           ├── definitions-internal.d.ts
+│   │           ├── definitions.d.ts
+│   │           ├── global.d.ts
+│   │           ├── index.d.ts
+│   │           ├── runtime.d.ts
+│   │           ├── util.d.ts
+│   │           └── web-plugin.d.ts
+│   ├── @ionic
+│   │   ├── cli-framework-output
+│   │   │   ├── LICENSE
+│   │   │   ├── README.md
+│   │   │   ├── dist
+│   │   │   │   ├── colors.d.ts
+│   │   │   │   ├── colors.js
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.js
+│   │   │   │   ├── logger.d.ts
+│   │   │   │   ├── logger.js
+│   │   │   │   ├── output.d.ts
+│   │   │   │   ├── output.js
+│   │   │   │   ├── tasks.d.ts
+│   │   │   │   ├── tasks.js
+│   │   │   │   ├── utils.d.ts
+│   │   │   │   └── utils.js
+│   │   │   └── package.json
+│   │   ├── utils-array
+│   │   │   ├── CHANGELOG.md
+│   │   │   ├── LICENSE
+│   │   │   ├── README.md
+│   │   │   ├── dist
+│   │   │   │   ├── index.d.ts
+│   │   │   │   └── index.js
+│   │   │   └── package.json
+│   │   ├── utils-fs
+│   │   │   ├── CHANGELOG.md
+│   │   │   ├── LICENSE
+│   │   │   ├── README.md
+│   │   │   ├── dist
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.js
+│   │   │   │   ├── safe.d.ts
+│   │   │   │   └── safe.js
+│   │   │   ├── node_modules
+│   │   │   │   └── fs-extra
+│   │   │   │       ├── CHANGELOG.md
+│   │   │   │       ├── LICENSE
+│   │   │   │       ├── README.md
+│   │   │   │       ├── lib
+│   │   │   │       │   ├── copy
+│   │   │   │       │   │   ├── copy.js
+│   │   │   │       │   │   └── index.js
+│   │   │   │       │   ├── copy-sync
+│   │   │   │       │   │   ├── copy-sync.js
+│   │   │   │       │   │   └── index.js
+│   │   │   │       │   ├── empty
+│   │   │   │       │   │   └── index.js
+│   │   │   │       │   ├── ensure
+│   │   │   │       │   │   ├── file.js
+│   │   │   │       │   │   ├── index.js
+│   │   │   │       │   │   ├── link.js
+│   │   │   │       │   │   ├── symlink-paths.js
+│   │   │   │       │   │   ├── symlink-type.js
+│   │   │   │       │   │   └── symlink.js
+│   │   │   │       │   ├── fs
+│   │   │   │       │   │   └── index.js
+│   │   │   │       │   ├── index.js
+│   │   │   │       │   ├── json
+│   │   │   │       │   │   ├── index.js
+│   │   │   │       │   │   ├── jsonfile.js
+│   │   │   │       │   │   ├── output-json-sync.js
+│   │   │   │       │   │   └── output-json.js
+│   │   │   │       │   ├── mkdirs
+│   │   │   │       │   │   ├── index.js
+│   │   │   │       │   │   └── make-dir.js
+│   │   │   │       │   ├── move
+│   │   │   │       │   │   ├── index.js
+│   │   │   │       │   │   └── move.js
+│   │   │   │       │   ├── move-sync
+│   │   │   │       │   │   ├── index.js
+│   │   │   │       │   │   └── move-sync.js
+│   │   │   │       │   ├── output
+│   │   │   │       │   │   └── index.js
+│   │   │   │       │   ├── path-exists
+│   │   │   │       │   │   └── index.js
+│   │   │   │       │   ├── remove
+│   │   │   │       │   │   ├── index.js
+│   │   │   │       │   │   └── rimraf.js
+│   │   │   │       │   └── util
+│   │   │   │       │       ├── stat.js
+│   │   │   │       │       └── utimes.js
+│   │   │   │       └── package.json
+│   │   │   └── package.json
+│   │   ├── utils-object
+│   │   │   ├── CHANGELOG.md
+│   │   │   ├── LICENSE
+│   │   │   ├── README.md
+│   │   │   ├── dist
+│   │   │   │   ├── index.d.ts
+│   │   │   │   └── index.js
+│   │   │   └── package.json
+│   │   ├── utils-process
+│   │   │   ├── LICENSE
+│   │   │   ├── README.md
+│   │   │   ├── dist
+│   │   │   │   ├── index.d.ts
+│   │   │   │   └── index.js
+│   │   │   └── package.json
+│   │   ├── utils-stream
+│   │   │   ├── LICENSE
+│   │   │   ├── README.md
+│   │   │   ├── dist
+│   │   │   │   ├── index.d.ts
+│   │   │   │   └── index.js
+│   │   │   └── package.json
+│   │   ├── utils-subprocess
+│   │   │   ├── LICENSE
+│   │   │   ├── README.md
+│   │   │   ├── dist
+│   │   │   │   ├── index.d.ts
+│   │   │   │   └── index.js
+│   │   │   └── package.json
+│   │   └── utils-terminal
+│   │       ├── LICENSE
+│   │       ├── README.md
+│   │       ├── dist
+│   │       │   ├── ansi.d.ts
+│   │       │   ├── ansi.js
+│   │       │   ├── cursor.d.ts
+│   │       │   ├── cursor.js
+│   │       │   ├── format.d.ts
+│   │       │   ├── format.js
+│   │       │   ├── index.d.ts
+│   │       │   ├── index.js
+│   │       │   ├── info.d.ts
+│   │       │   └── info.js
+│   │       └── package.json
+│   ├── @isaacs
+│   │   └── fs-minipass
+│   │       ├── LICENSE
+│   │       ├── README.md
+│   │       ├── dist
+│   │       │   ├── commonjs
+│   │       │   │   ├── index.d.ts
+│   │       │   │   ├── index.d.ts.map
+│   │       │   │   ├── index.js
+│   │       │   │   ├── index.js.map
+│   │       │   │   └── package.json
+│   │       │   └── esm
+│   │       │       ├── index.d.ts
+│   │       │       ├── index.d.ts.map
+│   │       │       ├── index.js
+│   │       │       ├── index.js.map
+│   │       │       └── package.json
+│   │       └── package.json
+│   ├── @types
+│   │   ├── fs-extra
+│   │   │   ├── LICENSE
+│   │   │   ├── README.md
+│   │   │   ├── index.d.ts
+│   │   │   └── package.json
+│   │   ├── node
+│   │   │   ├── LICENSE
+│   │   │   ├── README.md
+│   │   │   ├── assert
+│   │   │   │   └── strict.d.ts
+│   │   │   ├── assert.d.ts
+│   │   │   ├── async_hooks.d.ts
+│   │   │   ├── buffer.buffer.d.ts
+│   │   │   ├── buffer.d.ts
+│   │   │   ├── child_process.d.ts
+│   │   │   ├── cluster.d.ts
+│   │   │   ├── console.d.ts
+│   │   │   ├── constants.d.ts
+│   │   │   ├── crypto.d.ts
+│   │   │   ├── dgram.d.ts
+│   │   │   ├── diagnostics_channel.d.ts
+│   │   │   ├── dns
+│   │   │   │   └── promises.d.ts
+│   │   │   ├── dns.d.ts
+│   │   │   ├── domain.d.ts
+│   │   │   ├── events.d.ts
+│   │   │   ├── fs
+│   │   │   │   └── promises.d.ts
+│   │   │   ├── fs.d.ts
+│   │   │   ├── globals.d.ts
+│   │   │   ├── globals.typedarray.d.ts
+│   │   │   ├── http.d.ts
+│   │   │   ├── http2.d.ts
+│   │   │   ├── https.d.ts
+│   │   │   ├── index.d.ts
+│   │   │   ├── inspector
+│   │   │   │   └── promises.d.ts
+│   │   │   ├── inspector.d.ts
+│   │   │   ├── inspector.generated.d.ts
+│   │   │   ├── module.d.ts
+│   │   │   ├── net.d.ts
+│   │   │   ├── os.d.ts
+│   │   │   ├── package.json
+│   │   │   ├── path
+│   │   │   │   ├── posix.d.ts
+│   │   │   │   └── win32.d.ts
+│   │   │   ├── path.d.ts
+│   │   │   ├── perf_hooks.d.ts
+│   │   │   ├── process.d.ts
+│   │   │   ├── punycode.d.ts
+│   │   │   ├── querystring.d.ts
+│   │   │   ├── quic.d.ts
+│   │   │   ├── readline
+│   │   │   │   └── promises.d.ts
+│   │   │   ├── readline.d.ts
+│   │   │   ├── repl.d.ts
+│   │   │   ├── sea.d.ts
+│   │   │   ├── sqlite.d.ts
+│   │   │   ├── stream
+│   │   │   │   ├── consumers.d.ts
+│   │   │   │   ├── iter.d.ts
+│   │   │   │   ├── promises.d.ts
+│   │   │   │   └── web.d.ts
+│   │   │   ├── stream.d.ts
+│   │   │   ├── string_decoder.d.ts
+│   │   │   ├── test
+│   │   │   │   └── reporters.d.ts
+│   │   │   ├── test.d.ts
+│   │   │   ├── timers
+│   │   │   │   └── promises.d.ts
+│   │   │   ├── timers.d.ts
+│   │   │   ├── tls.d.ts
+│   │   │   ├── trace_events.d.ts
+│   │   │   ├── ts5.6
+│   │   │   │   ├── buffer.buffer.d.ts
+│   │   │   │   ├── compatibility
+│   │   │   │   │   └── float16array.d.ts
+│   │   │   │   ├── globals.typedarray.d.ts
+│   │   │   │   └── index.d.ts
+│   │   │   ├── ts5.7
+│   │   │   │   ├── compatibility
+│   │   │   │   │   └── float16array.d.ts
+│   │   │   │   └── index.d.ts
+│   │   │   ├── tty.d.ts
+│   │   │   ├── url.d.ts
+│   │   │   ├── util
+│   │   │   │   └── types.d.ts
+│   │   │   ├── util.d.ts
+│   │   │   ├── v8.d.ts
+│   │   │   ├── vm.d.ts
+│   │   │   ├── wasi.d.ts
+│   │   │   ├── web-globals
+│   │   │   │   ├── abortcontroller.d.ts
+│   │   │   │   ├── blob.d.ts
+│   │   │   │   ├── console.d.ts
+│   │   │   │   ├── crypto.d.ts
+│   │   │   │   ├── domexception.d.ts
+│   │   │   │   ├── encoding.d.ts
+│   │   │   │   ├── events.d.ts
+│   │   │   │   ├── fetch.d.ts
+│   │   │   │   ├── importmeta.d.ts
+│   │   │   │   ├── messaging.d.ts
+│   │   │   │   ├── navigator.d.ts
+│   │   │   │   ├── performance.d.ts
+│   │   │   │   ├── storage.d.ts
+│   │   │   │   ├── streams.d.ts
+│   │   │   │   ├── timers.d.ts
+│   │   │   │   └── url.d.ts
+│   │   │   ├── worker_threads.d.ts
+│   │   │   ├── zlib
+│   │   │   │   └── iter.d.ts
+│   │   │   └── zlib.d.ts
+│   │   └── slice-ansi
+│   │       ├── LICENSE
+│   │       ├── README.md
+│   │       ├── index.d.ts
+│   │       └── package.json
+│   ├── @xmldom
+│   │   └── xmldom
+│   │       ├── CHANGELOG.md
+│   │       ├── LICENSE
+│   │       ├── SECURITY.md
+│   │       ├── index.d.ts
+│   │       ├── lib
+│   │       │   ├── .eslintrc.yml
+│   │       │   ├── conventions.js
+│   │       │   ├── dom-parser.js
+│   │       │   ├── dom.js
+│   │       │   ├── entities.js
+│   │       │   ├── errors.js
+│   │       │   ├── grammar.js
+│   │       │   ├── index.js
+│   │       │   └── sax.js
+│   │       ├── package.json
+│   │       └── readme.md
+│   ├── ansi-regex
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── ansi-styles
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── astral-regex
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── at-least-node
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── index.js
+│   │   └── package.json
+│   ├── balanced-match
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   └── package.json
+│   │   │   └── esm
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       └── package.json
+│   │   └── package.json
+│   ├── base64-js
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── base64js.min.js
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   └── package.json
+│   ├── big-integer
+│   │   ├── BigInteger.d.ts
+│   │   ├── BigInteger.js
+│   │   ├── BigInteger.min.js
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── bower.json
+│   │   ├── package.json
+│   │   └── tsconfig.json
+│   ├── bplist-parser
+│   │   ├── .editorconfig
+│   │   ├── .eslintignore
+│   │   ├── .eslintrc.js
+│   │   ├── README.md
+│   │   ├── bplistParser.d.ts
+│   │   ├── bplistParser.js
+│   │   └── package.json
+│   ├── brace-expansion
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   └── package.json
+│   │   │   └── esm
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       └── package.json
+│   │   └── package.json
+│   ├── buffer-crc32
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── index.js
+│   │   └── package.json
+│   ├── chownr
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   └── package.json
+│   │   │   └── esm
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       └── package.json
+│   │   └── package.json
+│   ├── color-convert
+│   │   ├── CHANGELOG.md
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── conversions.js
+│   │   ├── index.js
+│   │   ├── package.json
+│   │   └── route.js
+│   ├── color-name
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── index.js
+│   │   └── package.json
+│   ├── commander
+│   │   ├── LICENSE
+│   │   ├── Readme.md
+│   │   ├── esm.mjs
+│   │   ├── index.js
+│   │   ├── lib
+│   │   │   ├── argument.js
+│   │   │   ├── command.js
+│   │   │   ├── error.js
+│   │   │   ├── help.js
+│   │   │   ├── option.js
+│   │   │   └── suggestSimilar.js
+│   │   ├── package-support.json
+│   │   ├── package.json
+│   │   └── typings
+│   │       ├── esm.d.mts
+│   │       └── index.d.ts
+│   ├── cross-spawn
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── index.js
+│   │   ├── lib
+│   │   │   ├── enoent.js
+│   │   │   ├── parse.js
+│   │   │   └── util
+│   │   │       ├── escape.js
+│   │   │       ├── readShebang.js
+│   │   │       └── resolveCommand.js
+│   │   └── package.json
+│   ├── debug
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── package.json
+│   │   └── src
+│   │       ├── browser.js
+│   │       ├── common.js
+│   │       ├── index.js
+│   │       └── node.js
+│   ├── define-lazy-prop
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── elementtree
+│   │   ├── .npmignore
+│   │   ├── .travis.yml
+│   │   ├── CHANGES.md
+│   │   ├── LICENSE.txt
+│   │   ├── Makefile
+│   │   ├── NOTICE
+│   │   ├── README.md
+│   │   ├── lib
+│   │   │   ├── constants.js
+│   │   │   ├── elementpath.js
+│   │   │   ├── elementtree.js
+│   │   │   ├── errors.js
+│   │   │   ├── parser.js
+│   │   │   ├── parsers
+│   │   │   │   ├── index.js
+│   │   │   │   └── sax.js
+│   │   │   ├── sprintf.js
+│   │   │   ├── treebuilder.js
+│   │   │   └── utils.js
+│   │   ├── package.json
+│   │   └── tests
+│   │       ├── data
+│   │       │   ├── bom-xml.xml
+│   │       │   ├── xml1.xml
+│   │       │   └── xml2.xml
+│   │       └── test-simple.js
+│   ├── emoji-regex
+│   │   ├── LICENSE-MIT.txt
+│   │   ├── README.md
+│   │   ├── es2015
+│   │   │   ├── index.js
+│   │   │   └── text.js
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── package.json
+│   │   └── text.js
+│   ├── env-paths
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── fd-slicer
+│   │   ├── .npmignore
+│   │   ├── .travis.yml
+│   │   ├── CHANGELOG.md
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── index.js
+│   │   ├── package.json
+│   │   └── test
+│   │       └── test.js
+│   ├── fs-extra
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── lib
+│   │   │   ├── copy
+│   │   │   │   ├── copy-sync.js
+│   │   │   │   ├── copy.js
+│   │   │   │   └── index.js
+│   │   │   ├── empty
+│   │   │   │   └── index.js
+│   │   │   ├── ensure
+│   │   │   │   ├── file.js
+│   │   │   │   ├── index.js
+│   │   │   │   ├── link.js
+│   │   │   │   ├── symlink-paths.js
+│   │   │   │   ├── symlink-type.js
+│   │   │   │   └── symlink.js
+│   │   │   ├── esm.mjs
+│   │   │   ├── fs
+│   │   │   │   └── index.js
+│   │   │   ├── index.js
+│   │   │   ├── json
+│   │   │   │   ├── index.js
+│   │   │   │   ├── jsonfile.js
+│   │   │   │   ├── output-json-sync.js
+│   │   │   │   └── output-json.js
+│   │   │   ├── mkdirs
+│   │   │   │   ├── index.js
+│   │   │   │   ├── make-dir.js
+│   │   │   │   └── utils.js
+│   │   │   ├── move
+│   │   │   │   ├── index.js
+│   │   │   │   ├── move-sync.js
+│   │   │   │   └── move.js
+│   │   │   ├── output-file
+│   │   │   │   └── index.js
+│   │   │   ├── path-exists
+│   │   │   │   └── index.js
+│   │   │   ├── remove
+│   │   │   │   └── index.js
+│   │   │   └── util
+│   │   │       ├── async.js
+│   │   │       ├── stat.js
+│   │   │       └── utimes.js
+│   │   └── package.json
+│   ├── glob
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── glob.d.ts
+│   │   │   │   ├── glob.d.ts.map
+│   │   │   │   ├── glob.js
+│   │   │   │   ├── glob.js.map
+│   │   │   │   ├── has-magic.d.ts
+│   │   │   │   ├── has-magic.d.ts.map
+│   │   │   │   ├── has-magic.js
+│   │   │   │   ├── has-magic.js.map
+│   │   │   │   ├── ignore.d.ts
+│   │   │   │   ├── ignore.d.ts.map
+│   │   │   │   ├── ignore.js
+│   │   │   │   ├── ignore.js.map
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   ├── index.min.js
+│   │   │   │   ├── index.min.js.map
+│   │   │   │   ├── package.json
+│   │   │   │   ├── pattern.d.ts
+│   │   │   │   ├── pattern.d.ts.map
+│   │   │   │   ├── pattern.js
+│   │   │   │   ├── pattern.js.map
+│   │   │   │   ├── processor.d.ts
+│   │   │   │   ├── processor.d.ts.map
+│   │   │   │   ├── processor.js
+│   │   │   │   ├── processor.js.map
+│   │   │   │   ├── walker.d.ts
+│   │   │   │   ├── walker.d.ts.map
+│   │   │   │   ├── walker.js
+│   │   │   │   └── walker.js.map
+│   │   │   └── esm
+│   │   │       ├── glob.d.ts
+│   │   │       ├── glob.d.ts.map
+│   │   │       ├── glob.js
+│   │   │       ├── glob.js.map
+│   │   │       ├── has-magic.d.ts
+│   │   │       ├── has-magic.d.ts.map
+│   │   │       ├── has-magic.js
+│   │   │       ├── has-magic.js.map
+│   │   │       ├── ignore.d.ts
+│   │   │       ├── ignore.d.ts.map
+│   │   │       ├── ignore.js
+│   │   │       ├── ignore.js.map
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       ├── index.min.js
+│   │   │       ├── index.min.js.map
+│   │   │       ├── package.json
+│   │   │       ├── pattern.d.ts
+│   │   │       ├── pattern.d.ts.map
+│   │   │       ├── pattern.js
+│   │   │       ├── pattern.js.map
+│   │   │       ├── processor.d.ts
+│   │   │       ├── processor.d.ts.map
+│   │   │       ├── processor.js
+│   │   │       ├── processor.js.map
+│   │   │       ├── walker.d.ts
+│   │   │       ├── walker.d.ts.map
+│   │   │       ├── walker.js
+│   │   │       └── walker.js.map
+│   │   └── package.json
+│   ├── graceful-fs
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── clone.js
+│   │   ├── graceful-fs.js
+│   │   ├── legacy-streams.js
+│   │   ├── package.json
+│   │   └── polyfills.js
+│   ├── inherits
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── inherits.js
+│   │   ├── inherits_browser.js
+│   │   └── package.json
+│   ├── ini
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── lib
+│   │   │   └── ini.js
+│   │   └── package.json
+│   ├── is-docker
+│   │   ├── cli.js
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── is-fullwidth-code-point
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── is-wsl
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── isexe
+│   │   ├── .npmignore
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── index.js
+│   │   ├── mode.js
+│   │   ├── package.json
+│   │   ├── test
+│   │   │   └── basic.js
+│   │   └── windows.js
+│   ├── jsonfile
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── index.js
+│   │   ├── package.json
+│   │   └── utils.js
+│   ├── kleur
+│   │   ├── colors.d.ts
+│   │   ├── colors.js
+│   │   ├── colors.mjs
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── index.mjs
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── lru-cache
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── browser
+│   │   │   │   │   ├── diagnostics-channel-browser.d.ts.map
+│   │   │   │   │   ├── diagnostics-channel-browser.js.map
+│   │   │   │   │   ├── diagnostics-channel.d.ts
+│   │   │   │   │   ├── diagnostics-channel.js
+│   │   │   │   │   ├── index.d.ts
+│   │   │   │   │   ├── index.d.ts.map
+│   │   │   │   │   ├── index.js
+│   │   │   │   │   ├── index.js.map
+│   │   │   │   │   ├── index.min.js
+│   │   │   │   │   ├── index.min.js.map
+│   │   │   │   │   ├── perf.d.ts
+│   │   │   │   │   ├── perf.d.ts.map
+│   │   │   │   │   ├── perf.js
+│   │   │   │   │   └── perf.js.map
+│   │   │   │   ├── diagnostics-channel-cjs.cjs.map
+│   │   │   │   ├── diagnostics-channel-cjs.d.cts.map
+│   │   │   │   ├── diagnostics-channel.d.ts
+│   │   │   │   ├── diagnostics-channel.js
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   ├── index.min.js
+│   │   │   │   ├── index.min.js.map
+│   │   │   │   ├── node
+│   │   │   │   │   ├── diagnostics-channel-node.d.ts.map
+│   │   │   │   │   ├── diagnostics-channel-node.js.map
+│   │   │   │   │   ├── diagnostics-channel.d.ts
+│   │   │   │   │   ├── diagnostics-channel.js
+│   │   │   │   │   ├── index.d.ts
+│   │   │   │   │   ├── index.d.ts.map
+│   │   │   │   │   ├── index.js
+│   │   │   │   │   ├── index.js.map
+│   │   │   │   │   ├── index.min.js
+│   │   │   │   │   ├── index.min.js.map
+│   │   │   │   │   ├── perf.d.ts
+│   │   │   │   │   ├── perf.d.ts.map
+│   │   │   │   │   ├── perf.js
+│   │   │   │   │   └── perf.js.map
+│   │   │   │   ├── package.json
+│   │   │   │   ├── perf.d.ts
+│   │   │   │   ├── perf.d.ts.map
+│   │   │   │   ├── perf.js
+│   │   │   │   └── perf.js.map
+│   │   │   └── esm
+│   │   │       ├── browser
+│   │   │       │   ├── diagnostics-channel-browser.d.ts.map
+│   │   │       │   ├── diagnostics-channel-browser.js.map
+│   │   │       │   ├── diagnostics-channel.d.ts
+│   │   │       │   ├── diagnostics-channel.js
+│   │   │       │   ├── index.d.ts
+│   │   │       │   ├── index.d.ts.map
+│   │   │       │   ├── index.js
+│   │   │       │   ├── index.js.map
+│   │   │       │   ├── index.min.js
+│   │   │       │   ├── index.min.js.map
+│   │   │       │   ├── perf.d.ts
+│   │   │       │   ├── perf.d.ts.map
+│   │   │       │   ├── perf.js
+│   │   │       │   └── perf.js.map
+│   │   │       ├── diagnostics-channel-esm.d.mts.map
+│   │   │       ├── diagnostics-channel-esm.mjs.map
+│   │   │       ├── diagnostics-channel.d.ts
+│   │   │       ├── diagnostics-channel.js
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       ├── index.min.js
+│   │   │       ├── index.min.js.map
+│   │   │       ├── node
+│   │   │       │   ├── diagnostics-channel-node.d.ts.map
+│   │   │       │   ├── diagnostics-channel-node.js.map
+│   │   │       │   ├── diagnostics-channel.d.ts
+│   │   │       │   ├── diagnostics-channel.js
+│   │   │       │   ├── index.d.ts
+│   │   │       │   ├── index.d.ts.map
+│   │   │       │   ├── index.js
+│   │   │       │   ├── index.js.map
+│   │   │       │   ├── index.min.js
+│   │   │       │   ├── index.min.js.map
+│   │   │       │   ├── perf.d.ts
+│   │   │       │   ├── perf.d.ts.map
+│   │   │       │   ├── perf.js
+│   │   │       │   └── perf.js.map
+│   │   │       ├── package.json
+│   │   │       ├── perf.d.ts
+│   │   │       ├── perf.d.ts.map
+│   │   │       ├── perf.js
+│   │   │       └── perf.js.map
+│   │   └── package.json
+│   ├── minimatch
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── assert-valid-pattern.d.ts
+│   │   │   │   ├── assert-valid-pattern.d.ts.map
+│   │   │   │   ├── assert-valid-pattern.js
+│   │   │   │   ├── assert-valid-pattern.js.map
+│   │   │   │   ├── ast.d.ts
+│   │   │   │   ├── ast.d.ts.map
+│   │   │   │   ├── ast.js
+│   │   │   │   ├── ast.js.map
+│   │   │   │   ├── brace-expressions.d.ts
+│   │   │   │   ├── brace-expressions.d.ts.map
+│   │   │   │   ├── brace-expressions.js
+│   │   │   │   ├── brace-expressions.js.map
+│   │   │   │   ├── escape.d.ts
+│   │   │   │   ├── escape.d.ts.map
+│   │   │   │   ├── escape.js
+│   │   │   │   ├── escape.js.map
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   ├── package.json
+│   │   │   │   ├── unescape.d.ts
+│   │   │   │   ├── unescape.d.ts.map
+│   │   │   │   ├── unescape.js
+│   │   │   │   └── unescape.js.map
+│   │   │   └── esm
+│   │   │       ├── assert-valid-pattern.d.ts
+│   │   │       ├── assert-valid-pattern.d.ts.map
+│   │   │       ├── assert-valid-pattern.js
+│   │   │       ├── assert-valid-pattern.js.map
+│   │   │       ├── ast.d.ts
+│   │   │       ├── ast.d.ts.map
+│   │   │       ├── ast.js
+│   │   │       ├── ast.js.map
+│   │   │       ├── brace-expressions.d.ts
+│   │   │       ├── brace-expressions.d.ts.map
+│   │   │       ├── brace-expressions.js
+│   │   │       ├── brace-expressions.js.map
+│   │   │       ├── escape.d.ts
+│   │   │       ├── escape.d.ts.map
+│   │   │       ├── escape.js
+│   │   │       ├── escape.js.map
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       ├── package.json
+│   │   │       ├── unescape.d.ts
+│   │   │       ├── unescape.d.ts.map
+│   │   │       ├── unescape.js
+│   │   │       └── unescape.js.map
+│   │   └── package.json
+│   ├── minipass
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   └── package.json
+│   │   │   └── esm
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       └── package.json
+│   │   └── package.json
+│   ├── minizlib
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── constants.d.ts
+│   │   │   │   ├── constants.d.ts.map
+│   │   │   │   ├── constants.js
+│   │   │   │   ├── constants.js.map
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   └── package.json
+│   │   │   └── esm
+│   │   │       ├── constants.d.ts
+│   │   │       ├── constants.d.ts.map
+│   │   │       ├── constants.js
+│   │   │       ├── constants.js.map
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       └── package.json
+│   │   └── package.json
+│   ├── ms
+│   │   ├── index.js
+│   │   ├── license.md
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── native-run
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── assets
+│   │   │   └── android
+│   │   │       └── skins
+│   │   │           ├── LICENSE
+│   │   │           ├── README.md
+│   │   │           ├── nexus_5x
+│   │   │           │   ├── land_back.webp
+│   │   │           │   ├── land_fore.webp
+│   │   │           │   ├── land_shadow.webp
+│   │   │           │   ├── layout
+│   │   │           │   ├── port_back.webp
+│   │   │           │   ├── port_fore.webp
+│   │   │           │   └── port_shadow.webp
+│   │   │           ├── pixel
+│   │   │           │   ├── land_back.webp
+│   │   │           │   ├── land_fore.webp
+│   │   │           │   ├── land_shadow.webp
+│   │   │           │   ├── layout
+│   │   │           │   ├── port_back.webp
+│   │   │           │   ├── port_fore.webp
+│   │   │           │   └── port_shadow.webp
+│   │   │           ├── pixel_2
+│   │   │           │   ├── land_back.webp
+│   │   │           │   ├── land_fore.webp
+│   │   │           │   ├── land_shadow.webp
+│   │   │           │   ├── layout
+│   │   │           │   ├── port_back.webp
+│   │   │           │   ├── port_fore.webp
+│   │   │           │   └── port_shadow.webp
+│   │   │           └── pixel_3
+│   │   │               ├── layout
+│   │   │               ├── port_back.webp
+│   │   │               └── round_corners.webp
+│   │   ├── bin
+│   │   │   └── native-run
+│   │   ├── dist
+│   │   │   ├── android
+│   │   │   │   ├── help.js
+│   │   │   │   ├── index.js
+│   │   │   │   ├── list.js
+│   │   │   │   ├── run.js
+│   │   │   │   ├── sdk-info.js
+│   │   │   │   └── utils
+│   │   │   │       ├── adb.js
+│   │   │   │       ├── apk.js
+│   │   │   │       ├── avd.js
+│   │   │   │       ├── binary-xml-parser.js
+│   │   │   │       ├── emulator.js
+│   │   │   │       ├── list.js
+│   │   │   │       ├── run.js
+│   │   │   │       └── sdk
+│   │   │   │           ├── api.js
+│   │   │   │           ├── index.js
+│   │   │   │           └── xml.js
+│   │   │   ├── constants.js
+│   │   │   ├── errors.js
+│   │   │   ├── help.js
+│   │   │   ├── index.js
+│   │   │   ├── ios
+│   │   │   │   ├── help.js
+│   │   │   │   ├── index.js
+│   │   │   │   ├── lib
+│   │   │   │   │   ├── client
+│   │   │   │   │   │   ├── afc.js
+│   │   │   │   │   │   ├── client.js
+│   │   │   │   │   │   ├── debugserver.js
+│   │   │   │   │   │   ├── index.js
+│   │   │   │   │   │   ├── installation_proxy.js
+│   │   │   │   │   │   ├── lockdownd.js
+│   │   │   │   │   │   ├── mobile_image_mounter.js
+│   │   │   │   │   │   └── usbmuxd.js
+│   │   │   │   │   ├── index.js
+│   │   │   │   │   ├── lib-errors.js
+│   │   │   │   │   ├── manager.js
+│   │   │   │   │   └── protocol
+│   │   │   │   │       ├── afc.js
+│   │   │   │   │       ├── gdb.js
+│   │   │   │   │       ├── index.js
+│   │   │   │   │       ├── lockdown.js
+│   │   │   │   │       ├── protocol.js
+│   │   │   │   │       └── usbmux.js
+│   │   │   │   ├── list.js
+│   │   │   │   ├── run.js
+│   │   │   │   └── utils
+│   │   │   │       ├── app.js
+│   │   │   │       ├── device.js
+│   │   │   │       ├── simulator.js
+│   │   │   │       └── xcode.js
+│   │   │   ├── list.js
+│   │   │   └── utils
+│   │   │       ├── cli.js
+│   │   │       ├── fn.js
+│   │   │       ├── fs.js
+│   │   │       ├── ini.js
+│   │   │       ├── json.js
+│   │   │       ├── list.js
+│   │   │       ├── log.js
+│   │   │       ├── object.js
+│   │   │       ├── process.js
+│   │   │       └── unzip.js
+│   │   └── package.json
+│   ├── open
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   ├── readme.md
+│   │   └── xdg-open
+│   ├── package-json-from-dist
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   └── package.json
+│   │   │   └── esm
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       └── package.json
+│   │   └── package.json
+│   ├── path-key
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── path-scurry
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   └── package.json
+│   │   │   └── esm
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       └── package.json
+│   │   └── package.json
+│   ├── pend
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── index.js
+│   │   ├── package.json
+│   │   └── test.js
+│   ├── plist
+│   │   ├── .github
+│   │   │   └── workflows
+│   │   │       └── ci.yml
+│   │   ├── .jshintrc
+│   │   ├── History.md
+│   │   ├── LICENSE
+│   │   ├── Makefile
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── plist-build.js
+│   │   │   ├── plist-parse.js
+│   │   │   └── plist.js
+│   │   ├── examples
+│   │   │   └── browser
+│   │   │       └── index.html
+│   │   ├── index.js
+│   │   ├── lib
+│   │   │   ├── build.js
+│   │   │   └── parse.js
+│   │   └── package.json
+│   ├── prompts
+│   │   ├── dist
+│   │   │   ├── dateparts
+│   │   │   │   ├── datepart.js
+│   │   │   │   ├── day.js
+│   │   │   │   ├── hours.js
+│   │   │   │   ├── index.js
+│   │   │   │   ├── meridiem.js
+│   │   │   │   ├── milliseconds.js
+│   │   │   │   ├── minutes.js
+│   │   │   │   ├── month.js
+│   │   │   │   ├── seconds.js
+│   │   │   │   └── year.js
+│   │   │   ├── elements
+│   │   │   │   ├── autocomplete.js
+│   │   │   │   ├── autocompleteMultiselect.js
+│   │   │   │   ├── confirm.js
+│   │   │   │   ├── date.js
+│   │   │   │   ├── index.js
+│   │   │   │   ├── multiselect.js
+│   │   │   │   ├── number.js
+│   │   │   │   ├── prompt.js
+│   │   │   │   ├── select.js
+│   │   │   │   ├── text.js
+│   │   │   │   └── toggle.js
+│   │   │   ├── index.js
+│   │   │   ├── prompts.js
+│   │   │   └── util
+│   │   │       ├── action.js
+│   │   │       ├── clear.js
+│   │   │       ├── entriesToDisplay.js
+│   │   │       ├── figures.js
+│   │   │       ├── index.js
+│   │   │       ├── lines.js
+│   │   │       ├── strip.js
+│   │   │       ├── style.js
+│   │   │       └── wrap.js
+│   │   ├── index.js
+│   │   ├── lib
+│   │   │   ├── dateparts
+│   │   │   │   ├── datepart.js
+│   │   │   │   ├── day.js
+│   │   │   │   ├── hours.js
+│   │   │   │   ├── index.js
+│   │   │   │   ├── meridiem.js
+│   │   │   │   ├── milliseconds.js
+│   │   │   │   ├── minutes.js
+│   │   │   │   ├── month.js
+│   │   │   │   ├── seconds.js
+│   │   │   │   └── year.js
+│   │   │   ├── elements
+│   │   │   │   ├── autocomplete.js
+│   │   │   │   ├── autocompleteMultiselect.js
+│   │   │   │   ├── confirm.js
+│   │   │   │   ├── date.js
+│   │   │   │   ├── index.js
+│   │   │   │   ├── multiselect.js
+│   │   │   │   ├── number.js
+│   │   │   │   ├── prompt.js
+│   │   │   │   ├── select.js
+│   │   │   │   ├── text.js
+│   │   │   │   └── toggle.js
+│   │   │   ├── index.js
+│   │   │   ├── prompts.js
+│   │   │   └── util
+│   │   │       ├── action.js
+│   │   │       ├── clear.js
+│   │   │       ├── entriesToDisplay.js
+│   │   │       ├── figures.js
+│   │   │       ├── index.js
+│   │   │       ├── lines.js
+│   │   │       ├── strip.js
+│   │   │       ├── style.js
+│   │   │       └── wrap.js
+│   │   ├── license
+│   │   ├── node_modules
+│   │   │   └── kleur
+│   │   │       ├── index.js
+│   │   │       ├── kleur.d.ts
+│   │   │       ├── license
+│   │   │       ├── package.json
+│   │   │       └── readme.md
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── readable-stream
+│   │   ├── CONTRIBUTING.md
+│   │   ├── GOVERNANCE.md
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── errors-browser.js
+│   │   ├── errors.js
+│   │   ├── experimentalWarning.js
+│   │   ├── lib
+│   │   │   ├── _stream_duplex.js
+│   │   │   ├── _stream_passthrough.js
+│   │   │   ├── _stream_readable.js
+│   │   │   ├── _stream_transform.js
+│   │   │   ├── _stream_writable.js
+│   │   │   └── internal
+│   │   │       └── streams
+│   │   │           ├── async_iterator.js
+│   │   │           ├── buffer_list.js
+│   │   │           ├── destroy.js
+│   │   │           ├── end-of-stream.js
+│   │   │           ├── from-browser.js
+│   │   │           ├── from.js
+│   │   │           ├── pipeline.js
+│   │   │           ├── state.js
+│   │   │           ├── stream-browser.js
+│   │   │           └── stream.js
+│   │   ├── package.json
+│   │   ├── readable-browser.js
+│   │   └── readable.js
+│   ├── rimraf
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── default-tmp.d.ts
+│   │   │   │   ├── default-tmp.d.ts.map
+│   │   │   │   ├── default-tmp.js
+│   │   │   │   ├── default-tmp.js.map
+│   │   │   │   ├── error.d.ts
+│   │   │   │   ├── error.d.ts.map
+│   │   │   │   ├── error.js
+│   │   │   │   ├── error.js.map
+│   │   │   │   ├── fix-eperm.d.ts
+│   │   │   │   ├── fix-eperm.d.ts.map
+│   │   │   │   ├── fix-eperm.js
+│   │   │   │   ├── fix-eperm.js.map
+│   │   │   │   ├── fs.d.ts
+│   │   │   │   ├── fs.d.ts.map
+│   │   │   │   ├── fs.js
+│   │   │   │   ├── fs.js.map
+│   │   │   │   ├── ignore-enoent.d.ts
+│   │   │   │   ├── ignore-enoent.d.ts.map
+│   │   │   │   ├── ignore-enoent.js
+│   │   │   │   ├── ignore-enoent.js.map
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   ├── opt-arg.d.ts
+│   │   │   │   ├── opt-arg.d.ts.map
+│   │   │   │   ├── opt-arg.js
+│   │   │   │   ├── opt-arg.js.map
+│   │   │   │   ├── package.json
+│   │   │   │   ├── path-arg.d.ts
+│   │   │   │   ├── path-arg.d.ts.map
+│   │   │   │   ├── path-arg.js
+│   │   │   │   ├── path-arg.js.map
+│   │   │   │   ├── readdir-or-error.d.ts
+│   │   │   │   ├── readdir-or-error.d.ts.map
+│   │   │   │   ├── readdir-or-error.js
+│   │   │   │   ├── readdir-or-error.js.map
+│   │   │   │   ├── retry-busy.d.ts
+│   │   │   │   ├── retry-busy.d.ts.map
+│   │   │   │   ├── retry-busy.js
+│   │   │   │   ├── retry-busy.js.map
+│   │   │   │   ├── rimraf-manual.d.ts
+│   │   │   │   ├── rimraf-manual.d.ts.map
+│   │   │   │   ├── rimraf-manual.js
+│   │   │   │   ├── rimraf-manual.js.map
+│   │   │   │   ├── rimraf-move-remove.d.ts
+│   │   │   │   ├── rimraf-move-remove.d.ts.map
+│   │   │   │   ├── rimraf-move-remove.js
+│   │   │   │   ├── rimraf-move-remove.js.map
+│   │   │   │   ├── rimraf-native.d.ts
+│   │   │   │   ├── rimraf-native.d.ts.map
+│   │   │   │   ├── rimraf-native.js
+│   │   │   │   ├── rimraf-native.js.map
+│   │   │   │   ├── rimraf-posix.d.ts
+│   │   │   │   ├── rimraf-posix.d.ts.map
+│   │   │   │   ├── rimraf-posix.js
+│   │   │   │   ├── rimraf-posix.js.map
+│   │   │   │   ├── rimraf-windows.d.ts
+│   │   │   │   ├── rimraf-windows.d.ts.map
+│   │   │   │   ├── rimraf-windows.js
+│   │   │   │   ├── rimraf-windows.js.map
+│   │   │   │   ├── use-native.d.ts
+│   │   │   │   ├── use-native.d.ts.map
+│   │   │   │   ├── use-native.js
+│   │   │   │   └── use-native.js.map
+│   │   │   └── esm
+│   │   │       ├── bin.d.mts
+│   │   │       ├── bin.d.mts.map
+│   │   │       ├── bin.mjs
+│   │   │       ├── bin.mjs.map
+│   │   │       ├── default-tmp.d.ts
+│   │   │       ├── default-tmp.d.ts.map
+│   │   │       ├── default-tmp.js
+│   │   │       ├── default-tmp.js.map
+│   │   │       ├── error.d.ts
+│   │   │       ├── error.d.ts.map
+│   │   │       ├── error.js
+│   │   │       ├── error.js.map
+│   │   │       ├── fix-eperm.d.ts
+│   │   │       ├── fix-eperm.d.ts.map
+│   │   │       ├── fix-eperm.js
+│   │   │       ├── fix-eperm.js.map
+│   │   │       ├── fs.d.ts
+│   │   │       ├── fs.d.ts.map
+│   │   │       ├── fs.js
+│   │   │       ├── fs.js.map
+│   │   │       ├── ignore-enoent.d.ts
+│   │   │       ├── ignore-enoent.d.ts.map
+│   │   │       ├── ignore-enoent.js
+│   │   │       ├── ignore-enoent.js.map
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       ├── opt-arg.d.ts
+│   │   │       ├── opt-arg.d.ts.map
+│   │   │       ├── opt-arg.js
+│   │   │       ├── opt-arg.js.map
+│   │   │       ├── package.json
+│   │   │       ├── path-arg.d.ts
+│   │   │       ├── path-arg.d.ts.map
+│   │   │       ├── path-arg.js
+│   │   │       ├── path-arg.js.map
+│   │   │       ├── readdir-or-error.d.ts
+│   │   │       ├── readdir-or-error.d.ts.map
+│   │   │       ├── readdir-or-error.js
+│   │   │       ├── readdir-or-error.js.map
+│   │   │       ├── retry-busy.d.ts
+│   │   │       ├── retry-busy.d.ts.map
+│   │   │       ├── retry-busy.js
+│   │   │       ├── retry-busy.js.map
+│   │   │       ├── rimraf-manual.d.ts
+│   │   │       ├── rimraf-manual.d.ts.map
+│   │   │       ├── rimraf-manual.js
+│   │   │       ├── rimraf-manual.js.map
+│   │   │       ├── rimraf-move-remove.d.ts
+│   │   │       ├── rimraf-move-remove.d.ts.map
+│   │   │       ├── rimraf-move-remove.js
+│   │   │       ├── rimraf-move-remove.js.map
+│   │   │       ├── rimraf-native.d.ts
+│   │   │       ├── rimraf-native.d.ts.map
+│   │   │       ├── rimraf-native.js
+│   │   │       ├── rimraf-native.js.map
+│   │   │       ├── rimraf-posix.d.ts
+│   │   │       ├── rimraf-posix.d.ts.map
+│   │   │       ├── rimraf-posix.js
+│   │   │       ├── rimraf-posix.js.map
+│   │   │       ├── rimraf-windows.d.ts
+│   │   │       ├── rimraf-windows.d.ts.map
+│   │   │       ├── rimraf-windows.js
+│   │   │       ├── rimraf-windows.js.map
+│   │   │       ├── use-native.d.ts
+│   │   │       ├── use-native.d.ts.map
+│   │   │       ├── use-native.js
+│   │   │       └── use-native.js.map
+│   │   └── package.json
+│   ├── safe-buffer
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   └── package.json
+│   ├── sax
+│   │   ├── LICENSE
+│   │   ├── LICENSE-W3C.html
+│   │   ├── README.md
+│   │   ├── lib
+│   │   │   └── sax.js
+│   │   └── package.json
+│   ├── semver
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── bin
+│   │   │   └── semver.js
+│   │   ├── classes
+│   │   │   ├── comparator.js
+│   │   │   ├── index.js
+│   │   │   ├── range.js
+│   │   │   └── semver.js
+│   │   ├── functions
+│   │   │   ├── clean.js
+│   │   │   ├── cmp.js
+│   │   │   ├── coerce.js
+│   │   │   ├── compare-build.js
+│   │   │   ├── compare-loose.js
+│   │   │   ├── compare.js
+│   │   │   ├── diff.js
+│   │   │   ├── eq.js
+│   │   │   ├── gt.js
+│   │   │   ├── gte.js
+│   │   │   ├── inc.js
+│   │   │   ├── lt.js
+│   │   │   ├── lte.js
+│   │   │   ├── major.js
+│   │   │   ├── minor.js
+│   │   │   ├── neq.js
+│   │   │   ├── parse.js
+│   │   │   ├── patch.js
+│   │   │   ├── prerelease.js
+│   │   │   ├── rcompare.js
+│   │   │   ├── rsort.js
+│   │   │   ├── satisfies.js
+│   │   │   ├── sort.js
+│   │   │   ├── truncate.js
+│   │   │   └── valid.js
+│   │   ├── index.js
+│   │   ├── internal
+│   │   │   ├── constants.js
+│   │   │   ├── debug.js
+│   │   │   ├── identifiers.js
+│   │   │   ├── lrucache.js
+│   │   │   ├── parse-options.js
+│   │   │   └── re.js
+│   │   ├── package.json
+│   │   ├── preload.js
+│   │   ├── range.bnf
+│   │   └── ranges
+│   │       ├── gtr.js
+│   │       ├── intersects.js
+│   │       ├── ltr.js
+│   │       ├── max-satisfying.js
+│   │       ├── min-satisfying.js
+│   │       ├── min-version.js
+│   │       ├── outside.js
+│   │       ├── simplify.js
+│   │       ├── subset.js
+│   │       ├── to-comparators.js
+│   │       └── valid.js
+│   ├── shebang-command
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── shebang-regex
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── signal-exit
+│   │   ├── LICENSE.txt
+│   │   ├── README.md
+│   │   ├── index.js
+│   │   ├── package.json
+│   │   └── signals.js
+│   ├── sisteransi
+│   │   ├── license
+│   │   ├── package.json
+│   │   ├── readme.md
+│   │   └── src
+│   │       ├── index.js
+│   │       └── sisteransi.d.ts
+│   ├── slice-ansi
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── split2
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── bench.js
+│   │   ├── index.js
+│   │   ├── package.json
+│   │   └── test.js
+│   ├── string-width
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── string_decoder
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── lib
+│   │   │   └── string_decoder.js
+│   │   └── package.json
+│   ├── strip-ansi
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── tar
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── create.d.ts
+│   │   │   │   ├── create.d.ts.map
+│   │   │   │   ├── create.js
+│   │   │   │   ├── create.js.map
+│   │   │   │   ├── cwd-error.d.ts
+│   │   │   │   ├── cwd-error.d.ts.map
+│   │   │   │   ├── cwd-error.js
+│   │   │   │   ├── cwd-error.js.map
+│   │   │   │   ├── extract.d.ts
+│   │   │   │   ├── extract.d.ts.map
+│   │   │   │   ├── extract.js
+│   │   │   │   ├── extract.js.map
+│   │   │   │   ├── get-write-flag.d.ts
+│   │   │   │   ├── get-write-flag.d.ts.map
+│   │   │   │   ├── get-write-flag.js
+│   │   │   │   ├── get-write-flag.js.map
+│   │   │   │   ├── header.d.ts
+│   │   │   │   ├── header.d.ts.map
+│   │   │   │   ├── header.js
+│   │   │   │   ├── header.js.map
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   ├── index.min.js
+│   │   │   │   ├── index.min.js.map
+│   │   │   │   ├── large-numbers.d.ts
+│   │   │   │   ├── large-numbers.d.ts.map
+│   │   │   │   ├── large-numbers.js
+│   │   │   │   ├── large-numbers.js.map
+│   │   │   │   ├── list.d.ts
+│   │   │   │   ├── list.d.ts.map
+│   │   │   │   ├── list.js
+│   │   │   │   ├── list.js.map
+│   │   │   │   ├── make-command.d.ts
+│   │   │   │   ├── make-command.d.ts.map
+│   │   │   │   ├── make-command.js
+│   │   │   │   ├── make-command.js.map
+│   │   │   │   ├── mkdir.d.ts
+│   │   │   │   ├── mkdir.d.ts.map
+│   │   │   │   ├── mkdir.js
+│   │   │   │   ├── mkdir.js.map
+│   │   │   │   ├── mode-fix.d.ts
+│   │   │   │   ├── mode-fix.d.ts.map
+│   │   │   │   ├── mode-fix.js
+│   │   │   │   ├── mode-fix.js.map
+│   │   │   │   ├── normalize-unicode.d.ts
+│   │   │   │   ├── normalize-unicode.d.ts.map
+│   │   │   │   ├── normalize-unicode.js
+│   │   │   │   ├── normalize-unicode.js.map
+│   │   │   │   ├── normalize-windows-path.d.ts
+│   │   │   │   ├── normalize-windows-path.d.ts.map
+│   │   │   │   ├── normalize-windows-path.js
+│   │   │   │   ├── normalize-windows-path.js.map
+│   │   │   │   ├── options.d.ts
+│   │   │   │   ├── options.d.ts.map
+│   │   │   │   ├── options.js
+│   │   │   │   ├── options.js.map
+│   │   │   │   ├── pack.d.ts
+│   │   │   │   ├── pack.d.ts.map
+│   │   │   │   ├── pack.js
+│   │   │   │   ├── pack.js.map
+│   │   │   │   ├── package.json
+│   │   │   │   ├── parse.d.ts
+│   │   │   │   ├── parse.d.ts.map
+│   │   │   │   ├── parse.js
+│   │   │   │   ├── parse.js.map
+│   │   │   │   ├── path-reservations.d.ts
+│   │   │   │   ├── path-reservations.d.ts.map
+│   │   │   │   ├── path-reservations.js
+│   │   │   │   ├── path-reservations.js.map
+│   │   │   │   ├── pax.d.ts
+│   │   │   │   ├── pax.d.ts.map
+│   │   │   │   ├── pax.js
+│   │   │   │   ├── pax.js.map
+│   │   │   │   ├── process-umask.d.ts
+│   │   │   │   ├── process-umask.d.ts.map
+│   │   │   │   ├── process-umask.js
+│   │   │   │   ├── process-umask.js.map
+│   │   │   │   ├── read-entry.d.ts
+│   │   │   │   ├── read-entry.d.ts.map
+│   │   │   │   ├── read-entry.js
+│   │   │   │   ├── read-entry.js.map
+│   │   │   │   ├── replace.d.ts
+│   │   │   │   ├── replace.d.ts.map
+│   │   │   │   ├── replace.js
+│   │   │   │   ├── replace.js.map
+│   │   │   │   ├── strip-absolute-path.d.ts
+│   │   │   │   ├── strip-absolute-path.d.ts.map
+│   │   │   │   ├── strip-absolute-path.js
+│   │   │   │   ├── strip-absolute-path.js.map
+│   │   │   │   ├── strip-trailing-slashes.d.ts
+│   │   │   │   ├── strip-trailing-slashes.d.ts.map
+│   │   │   │   ├── strip-trailing-slashes.js
+│   │   │   │   ├── strip-trailing-slashes.js.map
+│   │   │   │   ├── symlink-error.d.ts
+│   │   │   │   ├── symlink-error.d.ts.map
+│   │   │   │   ├── symlink-error.js
+│   │   │   │   ├── symlink-error.js.map
+│   │   │   │   ├── types.d.ts
+│   │   │   │   ├── types.d.ts.map
+│   │   │   │   ├── types.js
+│   │   │   │   ├── types.js.map
+│   │   │   │   ├── unpack.d.ts
+│   │   │   │   ├── unpack.d.ts.map
+│   │   │   │   ├── unpack.js
+│   │   │   │   ├── unpack.js.map
+│   │   │   │   ├── update.d.ts
+│   │   │   │   ├── update.d.ts.map
+│   │   │   │   ├── update.js
+│   │   │   │   ├── update.js.map
+│   │   │   │   ├── warn-method.d.ts
+│   │   │   │   ├── warn-method.d.ts.map
+│   │   │   │   ├── warn-method.js
+│   │   │   │   ├── warn-method.js.map
+│   │   │   │   ├── winchars.d.ts
+│   │   │   │   ├── winchars.d.ts.map
+│   │   │   │   ├── winchars.js
+│   │   │   │   ├── winchars.js.map
+│   │   │   │   ├── write-entry.d.ts
+│   │   │   │   ├── write-entry.d.ts.map
+│   │   │   │   ├── write-entry.js
+│   │   │   │   └── write-entry.js.map
+│   │   │   └── esm
+│   │   │       ├── create.d.ts
+│   │   │       ├── create.d.ts.map
+│   │   │       ├── create.js
+│   │   │       ├── create.js.map
+│   │   │       ├── cwd-error.d.ts
+│   │   │       ├── cwd-error.d.ts.map
+│   │   │       ├── cwd-error.js
+│   │   │       ├── cwd-error.js.map
+│   │   │       ├── extract.d.ts
+│   │   │       ├── extract.d.ts.map
+│   │   │       ├── extract.js
+│   │   │       ├── extract.js.map
+│   │   │       ├── get-write-flag.d.ts
+│   │   │       ├── get-write-flag.d.ts.map
+│   │   │       ├── get-write-flag.js
+│   │   │       ├── get-write-flag.js.map
+│   │   │       ├── header.d.ts
+│   │   │       ├── header.d.ts.map
+│   │   │       ├── header.js
+│   │   │       ├── header.js.map
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       ├── index.min.js
+│   │   │       ├── index.min.js.map
+│   │   │       ├── large-numbers.d.ts
+│   │   │       ├── large-numbers.d.ts.map
+│   │   │       ├── large-numbers.js
+│   │   │       ├── large-numbers.js.map
+│   │   │       ├── list.d.ts
+│   │   │       ├── list.d.ts.map
+│   │   │       ├── list.js
+│   │   │       ├── list.js.map
+│   │   │       ├── make-command.d.ts
+│   │   │       ├── make-command.d.ts.map
+│   │   │       ├── make-command.js
+│   │   │       ├── make-command.js.map
+│   │   │       ├── mkdir.d.ts
+│   │   │       ├── mkdir.d.ts.map
+│   │   │       ├── mkdir.js
+│   │   │       ├── mkdir.js.map
+│   │   │       ├── mode-fix.d.ts
+│   │   │       ├── mode-fix.d.ts.map
+│   │   │       ├── mode-fix.js
+│   │   │       ├── mode-fix.js.map
+│   │   │       ├── normalize-unicode.d.ts
+│   │   │       ├── normalize-unicode.d.ts.map
+│   │   │       ├── normalize-unicode.js
+│   │   │       ├── normalize-unicode.js.map
+│   │   │       ├── normalize-windows-path.d.ts
+│   │   │       ├── normalize-windows-path.d.ts.map
+│   │   │       ├── normalize-windows-path.js
+│   │   │       ├── normalize-windows-path.js.map
+│   │   │       ├── options.d.ts
+│   │   │       ├── options.d.ts.map
+│   │   │       ├── options.js
+│   │   │       ├── options.js.map
+│   │   │       ├── pack.d.ts
+│   │   │       ├── pack.d.ts.map
+│   │   │       ├── pack.js
+│   │   │       ├── pack.js.map
+│   │   │       ├── package.json
+│   │   │       ├── parse.d.ts
+│   │   │       ├── parse.d.ts.map
+│   │   │       ├── parse.js
+│   │   │       ├── parse.js.map
+│   │   │       ├── path-reservations.d.ts
+│   │   │       ├── path-reservations.d.ts.map
+│   │   │       ├── path-reservations.js
+│   │   │       ├── path-reservations.js.map
+│   │   │       ├── pax.d.ts
+│   │   │       ├── pax.d.ts.map
+│   │   │       ├── pax.js
+│   │   │       ├── pax.js.map
+│   │   │       ├── process-umask.d.ts
+│   │   │       ├── process-umask.d.ts.map
+│   │   │       ├── process-umask.js
+│   │   │       ├── process-umask.js.map
+│   │   │       ├── read-entry.d.ts
+│   │   │       ├── read-entry.d.ts.map
+│   │   │       ├── read-entry.js
+│   │   │       ├── read-entry.js.map
+│   │   │       ├── replace.d.ts
+│   │   │       ├── replace.d.ts.map
+│   │   │       ├── replace.js
+│   │   │       ├── replace.js.map
+│   │   │       ├── strip-absolute-path.d.ts
+│   │   │       ├── strip-absolute-path.d.ts.map
+│   │   │       ├── strip-absolute-path.js
+│   │   │       ├── strip-absolute-path.js.map
+│   │   │       ├── strip-trailing-slashes.d.ts
+│   │   │       ├── strip-trailing-slashes.d.ts.map
+│   │   │       ├── strip-trailing-slashes.js
+│   │   │       ├── strip-trailing-slashes.js.map
+│   │   │       ├── symlink-error.d.ts
+│   │   │       ├── symlink-error.d.ts.map
+│   │   │       ├── symlink-error.js
+│   │   │       ├── symlink-error.js.map
+│   │   │       ├── types.d.ts
+│   │   │       ├── types.d.ts.map
+│   │   │       ├── types.js
+│   │   │       ├── types.js.map
+│   │   │       ├── unpack.d.ts
+│   │   │       ├── unpack.d.ts.map
+│   │   │       ├── unpack.js
+│   │   │       ├── unpack.js.map
+│   │   │       ├── update.d.ts
+│   │   │       ├── update.d.ts.map
+│   │   │       ├── update.js
+│   │   │       ├── update.js.map
+│   │   │       ├── warn-method.d.ts
+│   │   │       ├── warn-method.d.ts.map
+│   │   │       ├── warn-method.js
+│   │   │       ├── warn-method.js.map
+│   │   │       ├── winchars.d.ts
+│   │   │       ├── winchars.d.ts.map
+│   │   │       ├── winchars.js
+│   │   │       ├── winchars.js.map
+│   │   │       ├── write-entry.d.ts
+│   │   │       ├── write-entry.d.ts.map
+│   │   │       ├── write-entry.js
+│   │   │       └── write-entry.js.map
+│   │   └── package.json
+│   ├── through2
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── package.json
+│   │   └── through2.js
+│   ├── tree-kill
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── cli.js
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   └── package.json
+│   ├── tslib
+│   │   ├── CopyrightNotice.txt
+│   │   ├── LICENSE.txt
+│   │   ├── README.md
+│   │   ├── SECURITY.md
+│   │   ├── modules
+│   │   │   ├── index.d.ts
+│   │   │   ├── index.js
+│   │   │   └── package.json
+│   │   ├── package.json
+│   │   ├── tslib.d.ts
+│   │   ├── tslib.es6.html
+│   │   ├── tslib.es6.js
+│   │   ├── tslib.es6.mjs
+│   │   ├── tslib.html
+│   │   └── tslib.js
+│   ├── undici-types
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── agent.d.ts
+│   │   ├── api.d.ts
+│   │   ├── balanced-pool.d.ts
+│   │   ├── cache-interceptor.d.ts
+│   │   ├── cache.d.ts
+│   │   ├── client-stats.d.ts
+│   │   ├── client.d.ts
+│   │   ├── connector.d.ts
+│   │   ├── content-type.d.ts
+│   │   ├── cookies.d.ts
+│   │   ├── diagnostics-channel.d.ts
+│   │   ├── dispatcher.d.ts
+│   │   ├── dispatcher1-wrapper.d.ts
+│   │   ├── env-http-proxy-agent.d.ts
+│   │   ├── errors.d.ts
+│   │   ├── eventsource.d.ts
+│   │   ├── fetch.d.ts
+│   │   ├── formdata.d.ts
+│   │   ├── global-dispatcher.d.ts
+│   │   ├── global-origin.d.ts
+│   │   ├── h2c-client.d.ts
+│   │   ├── handlers.d.ts
+│   │   ├── header.d.ts
+│   │   ├── index.d.ts
+│   │   ├── interceptors.d.ts
+│   │   ├── mock-agent.d.ts
+│   │   ├── mock-call-history.d.ts
+│   │   ├── mock-client.d.ts
+│   │   ├── mock-errors.d.ts
+│   │   ├── mock-interceptor.d.ts
+│   │   ├── mock-pool.d.ts
+│   │   ├── package.json
+│   │   ├── patch.d.ts
+│   │   ├── pool-stats.d.ts
+│   │   ├── pool.d.ts
+│   │   ├── proxy-agent.d.ts
+│   │   ├── readable.d.ts
+│   │   ├── retry-agent.d.ts
+│   │   ├── retry-handler.d.ts
+│   │   ├── round-robin-pool.d.ts
+│   │   ├── snapshot-agent.d.ts
+│   │   ├── socks5-proxy-agent.d.ts
+│   │   ├── util.d.ts
+│   │   ├── utility.d.ts
+│   │   ├── webidl.d.ts
+│   │   └── websocket.d.ts
+│   ├── universalify
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── index.js
+│   │   └── package.json
+│   ├── untildify
+│   │   ├── index.d.ts
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── util-deprecate
+│   │   ├── History.md
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── browser.js
+│   │   ├── node.js
+│   │   └── package.json
+│   ├── which
+│   │   ├── CHANGELOG.md
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── bin
+│   │   │   └── node-which
+│   │   ├── package.json
+│   │   └── which.js
+│   ├── wrap-ansi
+│   │   ├── index.js
+│   │   ├── license
+│   │   ├── package.json
+│   │   └── readme.md
+│   ├── xml2js
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── lib
+│   │   │   ├── bom.js
+│   │   │   ├── builder.js
+│   │   │   ├── defaults.js
+│   │   │   ├── parser.js
+│   │   │   ├── processors.js
+│   │   │   ├── xml2js.bc.js
+│   │   │   └── xml2js.js
+│   │   ├── node_modules
+│   │   │   └── xmlbuilder
+│   │   │       ├── CHANGELOG.md
+│   │   │       ├── LICENSE
+│   │   │       ├── README.md
+│   │   │       ├── appveyor.yml
+│   │   │       ├── lib
+│   │   │       │   ├── Derivation.js
+│   │   │       │   ├── DocumentPosition.js
+│   │   │       │   ├── NodeType.js
+│   │   │       │   ├── OperationType.js
+│   │   │       │   ├── Utility.js
+│   │   │       │   ├── WriterState.js
+│   │   │       │   ├── XMLAttribute.js
+│   │   │       │   ├── XMLCData.js
+│   │   │       │   ├── XMLCharacterData.js
+│   │   │       │   ├── XMLComment.js
+│   │   │       │   ├── XMLDOMConfiguration.js
+│   │   │       │   ├── XMLDOMErrorHandler.js
+│   │   │       │   ├── XMLDOMImplementation.js
+│   │   │       │   ├── XMLDOMStringList.js
+│   │   │       │   ├── XMLDTDAttList.js
+│   │   │       │   ├── XMLDTDElement.js
+│   │   │       │   ├── XMLDTDEntity.js
+│   │   │       │   ├── XMLDTDNotation.js
+│   │   │       │   ├── XMLDeclaration.js
+│   │   │       │   ├── XMLDocType.js
+│   │   │       │   ├── XMLDocument.js
+│   │   │       │   ├── XMLDocumentCB.js
+│   │   │       │   ├── XMLDocumentFragment.js
+│   │   │       │   ├── XMLDummy.js
+│   │   │       │   ├── XMLElement.js
+│   │   │       │   ├── XMLNamedNodeMap.js
+│   │   │       │   ├── XMLNode.js
+│   │   │       │   ├── XMLNodeFilter.js
+│   │   │       │   ├── XMLNodeList.js
+│   │   │       │   ├── XMLProcessingInstruction.js
+│   │   │       │   ├── XMLRaw.js
+│   │   │       │   ├── XMLStreamWriter.js
+│   │   │       │   ├── XMLStringWriter.js
+│   │   │       │   ├── XMLStringifier.js
+│   │   │       │   ├── XMLText.js
+│   │   │       │   ├── XMLTypeInfo.js
+│   │   │       │   ├── XMLUserDataHandler.js
+│   │   │       │   ├── XMLWriterBase.js
+│   │   │       │   └── index.js
+│   │   │       ├── package.json
+│   │   │       └── typings
+│   │   │           └── index.d.ts
+│   │   └── package.json
+│   ├── xmlbuilder
+│   │   ├── .nycrc
+│   │   ├── .vscode
+│   │   │   └── launch.json
+│   │   ├── CHANGELOG.md
+│   │   ├── LICENSE
+│   │   ├── README.md
+│   │   ├── lib
+│   │   │   ├── Derivation.js
+│   │   │   ├── DocumentPosition.js
+│   │   │   ├── NodeType.js
+│   │   │   ├── OperationType.js
+│   │   │   ├── Utility.js
+│   │   │   ├── WriterState.js
+│   │   │   ├── XMLAttribute.js
+│   │   │   ├── XMLCData.js
+│   │   │   ├── XMLCharacterData.js
+│   │   │   ├── XMLComment.js
+│   │   │   ├── XMLDOMConfiguration.js
+│   │   │   ├── XMLDOMErrorHandler.js
+│   │   │   ├── XMLDOMImplementation.js
+│   │   │   ├── XMLDOMStringList.js
+│   │   │   ├── XMLDTDAttList.js
+│   │   │   ├── XMLDTDElement.js
+│   │   │   ├── XMLDTDEntity.js
+│   │   │   ├── XMLDTDNotation.js
+│   │   │   ├── XMLDeclaration.js
+│   │   │   ├── XMLDocType.js
+│   │   │   ├── XMLDocument.js
+│   │   │   ├── XMLDocumentCB.js
+│   │   │   ├── XMLDocumentFragment.js
+│   │   │   ├── XMLDummy.js
+│   │   │   ├── XMLElement.js
+│   │   │   ├── XMLNamedNodeMap.js
+│   │   │   ├── XMLNode.js
+│   │   │   ├── XMLNodeFilter.js
+│   │   │   ├── XMLNodeList.js
+│   │   │   ├── XMLProcessingInstruction.js
+│   │   │   ├── XMLRaw.js
+│   │   │   ├── XMLStreamWriter.js
+│   │   │   ├── XMLStringWriter.js
+│   │   │   ├── XMLStringifier.js
+│   │   │   ├── XMLText.js
+│   │   │   ├── XMLTypeInfo.js
+│   │   │   ├── XMLUserDataHandler.js
+│   │   │   ├── XMLWriterBase.js
+│   │   │   └── index.js
+│   │   ├── package.json
+│   │   ├── perf
+│   │   │   ├── basic
+│   │   │   │   ├── escaping.coffee
+│   │   │   │   └── object.coffee
+│   │   │   ├── index.coffee
+│   │   │   └── perf.list
+│   │   └── typings
+│   │       └── index.d.ts
+│   ├── yallist
+│   │   ├── LICENSE.md
+│   │   ├── README.md
+│   │   ├── dist
+│   │   │   ├── commonjs
+│   │   │   │   ├── index.d.ts
+│   │   │   │   ├── index.d.ts.map
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.js.map
+│   │   │   │   └── package.json
+│   │   │   └── esm
+│   │   │       ├── index.d.ts
+│   │   │       ├── index.d.ts.map
+│   │   │       ├── index.js
+│   │   │       ├── index.js.map
+│   │   │       └── package.json
+│   │   └── package.json
+│   └── yauzl
+│       ├── LICENSE
+│       ├── README.md
+│       ├── index.js
+│       └── package.json
+├── package-lock.json
+├── package.json
+├── tree.txt
+└── www
+    └── index.html
+
+344 directories, 1954 files

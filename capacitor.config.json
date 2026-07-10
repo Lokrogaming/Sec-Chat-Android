@@ -1,0 +1,9 @@
+{
+  "appId": "secchat.lovable.app",
+  "appName": "Sec-Chat for android",
+  "webDir": "www",
+  "server": {
+    "url": "https://sec-chat.lovable.app",
+    "cleartext": false
+  }
+}
