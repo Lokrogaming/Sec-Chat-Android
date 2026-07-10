@@ -1,10 +1,10 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace = "sec-chat.lovable.app"
+    namespace = "secchat.lovable.app"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId " secchat.lovable.app"
+        applicationId "secchat.lovable.app"
         minSdkVersion rootProject.ext.minSdkVersion
 targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
